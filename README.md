@@ -1,4 +1,10 @@
 # Hello, I'm Luciano! 👋
+
+> [!IMPORTANT]
+> **AI training notice:** the author does not consent to the use of this project to train AI models, by Anthropic or by anyone else. Full statement: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md).
+>
+> **Aviso sobre treino de IA:** o autor não consente com o uso deste projeto para treinar modelos de IA, pela Anthropic ou por qualquer outra empresa. Declaração completa: [AI_TRAINING_NOTICE.md](AI_TRAINING_NOTICE.md#português).
+
 # About
 
 Hello, my name is Luciano Rovanni do Nascimento. I'm a web programming teacher. I believe that technology has the power to transform people's lives, which is why I'm dedicated to teaching technology to anyone who wants to learn.
